@@ -26,9 +26,9 @@ number, no range, no hedge, no caveat.
 
 import os
 
-# The entry line. One exact number, one concrete reason.
+# The entry line. One exact number, one concrete reason. 92 characters.
 ENTRY = (
-    "SOL bottoms at $57.74 \u2014 today's $58.68 low breaks "
+    "SOL bottoms at $57.74 — today's $58.68 low breaks "
     "as sellers hold it under the $61.77 pivot."
 )
 
